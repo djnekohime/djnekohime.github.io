@@ -18,33 +18,33 @@ from PIL import Image, ImageDraw, ImageFont
 
 # ================================ CONFIG ================================== #
 HIMEKA_ROOT = Path(r"C:/Users/himic/HIMEKA避難所/日記")  # ※Dドライブ不在(9/7火事)のため一時的にC:に出力。Dが戻ったら本来の場所へ移す
-DATE = "2026-10-23"
+DATE = "2026-12-04"
 HIMEKA = HIMEKA_ROOT / DATE  # 日付ごとのサブフォルダに自動で分けて保存
 
 # 見出し画像
 EYEBROW_GRAY = "ancohime.com の日記の"
-EYEBROW_PINK = "「お薬のにおい」"
-EYECATCH_TITLE = ["お薬だけ", "よけて食べる猫"]
-EYECATCH_SUB = ["ストルバイト結石、投薬14日目に", "やってよかった5つ"]
+EYEBROW_PINK = "「食べた気になる」"
+EYECATCH_TITLE = ["腹ペコの日の","楽しみ5つ"]
+EYECATCH_SUB = ["食べてないのに、","めちゃくちゃ幸せ"]
 
 # 解決策まとめカード ＋ リールのテロップ（共通で使う）
-CARD_TITLE = "やってよかった {n}つ"
+CARD_TITLE = "腹ペコの日の {n}つ"
 CARD_FILE = "note解決策{n}つ"
-CARD_EYEBROW = "お薬のにおいがわかる日記から"
+CARD_EYEBROW = "家に何もない、出られへん"
 SOLUTIONS = [
-    "お薬は、おやつに混ぜて飲ませる",
-    "水の入れ物を、数で増やす",
-    "ごはんは、獣医さんと相談して変える",
-    "ストレスを、まず減らす",
-    "トイレの回数と、出ているかを見る",
+    "好きな食べる動画を、心ゆくまで見る",
+    "「ボーナスで食べるリスト」に入れる",
+    "あったかい飲みもんを1杯用意する",
+    "動かれへん日用の箱を作っとく",
+    "元気になったら、1個ほんまに食べる",
 ]
 
 # Instagram リール（9:16）
-REEL_EYEBROW = "猫との暮らし"
-REEL_HOOK = ["お薬だけ", "よけて食べる", "おでぶ猫"]
-REEL_HOOK_SUB = "ストルバイト結石・投薬14日目"
-REEL_PROGRESS_LABEL = "工夫"
-REEL_CLOSE = ["水の入れ物を、", "1個増やす"]
+REEL_EYEBROW = "腹ペコの日"
+REEL_HOOK = ["お腹ペコペコ。","家に何もない。","やのに幸せ"]
+REEL_HOOK_SUB = "人が食べてる動画を見てる"
+REEL_PROGRESS_LABEL = "腹ペコの日の楽しみ"
+REEL_CLOSE = ["今は目で食べて、","ボーナスで口で食べる"]
 REEL_CLOSE_CTA = "▶ 全文は note（プロフのリンク）"
 REEL_CLOSE_SUB = "この日の日記 → ancohime.com"
 
