@@ -18,33 +18,33 @@ from PIL import Image, ImageDraw, ImageFont
 
 # ================================ CONFIG ================================== #
 HIMEKA_ROOT = Path(r"C:/Users/himic/HIMEKA避難所/日記")  # ※Dドライブ不在(9/7火事)のため一時的にC:に出力。Dが戻ったら本来の場所へ移す
-DATE = "2026-12-04"
+DATE = "2026-12-14"
 HIMEKA = HIMEKA_ROOT / DATE  # 日付ごとのサブフォルダに自動で分けて保存
 
 # 見出し画像
 EYEBROW_GRAY = "ancohime.com の日記の"
-EYEBROW_PINK = "「食べた気になる」"
-EYECATCH_TITLE = ["腹ペコの日の","楽しみ5つ"]
-EYECATCH_SUB = ["食べてないのに、","めちゃくちゃ幸せ"]
+EYEBROW_PINK = "「熱くなる旦那」"
+EYECATCH_TITLE = ["お金の持たせ方","5つ"]
+EYECATCH_SUB = ["忘年会の10万円、","パチンコで溶けた"]
 
 # 解決策まとめカード ＋ リールのテロップ（共通で使う）
-CARD_TITLE = "腹ペコの日の {n}つ"
+CARD_TITLE = "熱くなる人への {n}つ"
 CARD_FILE = "note解決策{n}つ"
-CARD_EYEBROW = "家に何もない、出られへん"
+CARD_EYEBROW = "小遣い以上、溶かしてきた"
 SOLUTIONS = [
-    "好きな食べる動画を、心ゆくまで見る",
-    "「ボーナスで食べるリスト」に入れる",
-    "あったかい飲みもんを1杯用意する",
-    "動かれへん日用の箱を作っとく",
-    "元気になったら、1個ほんまに食べる",
+    "持っていく額を、先に決めて渡す",
+    "忘年会代は、先に払っておく",
+    "熱くなったら席を立つ線を決める",
+    "臨時で渡したお金は、記録に残す",
+    "続くなら、相談窓口に電話する",
 ]
 
 # Instagram リール（9:16）
-REEL_EYEBROW = "腹ペコの日"
-REEL_HOOK = ["お腹ペコペコ。","家に何もない。","やのに幸せ"]
-REEL_HOOK_SUB = "人が食べてる動画を見てる"
-REEL_PROGRESS_LABEL = "腹ペコの日の楽しみ"
-REEL_CLOSE = ["今は目で食べて、","ボーナスで口で食べる"]
+REEL_EYEBROW = "忘年会の10万円"
+REEL_HOOK = ["小遣い以上を、","パチンコで","溶かしてきた"]
+REEL_HOOK_SUB = "熱くなったら見境つかん"
+REEL_PROGRESS_LABEL = "熱くなる人への5つ"
+REEL_CLOSE = ["熱くなる前に、","線を決めとく"]
 REEL_CLOSE_CTA = "▶ 全文は note（プロフのリンク）"
 REEL_CLOSE_SUB = "この日の日記 → ancohime.com"
 
