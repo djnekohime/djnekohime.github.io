@@ -33,17 +33,19 @@ CARD_FILE = "note解決策{n}つ"
 CARD_EYEBROW = "やらへん言い訳は、いくらでも作れる"
 SOLUTIONS = [
     "待ってる人を作る",
-    "別の楽しみにくっつける",
     "答えんと進まん仕組みにする",
-    "小さすぎる一歩にする",
+    "道具は見える場所に出しておく",
+    "続く習慣のとなりにくっつける",
     "言い訳を書き出して見る",
+    "一歩だけを今日のノルマにする",
+    "動けん日は人に頼んで動かしてもらう",
 ]
 
 # Instagram リール（9:16）
 REEL_EYEBROW = "やらない言い訳"
 REEL_HOOK = ["動画はできる","英語はできへん","なんでや"]
 REEL_HOOK_SUB = "答えは、待ってる人"
-REEL_PROGRESS_LABEL = "言い訳を封じる5つ"
+REEL_PROGRESS_LABEL = "言い訳を封じる7つ"
 REEL_CLOSE = ["まず、道具を","置くだけ"]
 REEL_CLOSE_CTA = "▶ 全文は note（プロフのリンク）"
 REEL_CLOSE_SUB = "この日の日記 → ancohime.com"
