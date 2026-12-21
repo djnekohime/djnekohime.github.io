@@ -18,33 +18,33 @@ from PIL import Image, ImageDraw, ImageFont
 
 # ================================ CONFIG ================================== #
 HIMEKA_ROOT = Path(r"C:/Users/himic/HIMEKA避難所/日記")  # ※Dドライブ不在(9/7火事)のため一時的にC:に出力。Dが戻ったら本来の場所へ移す
-DATE = "2026-12-14"
+DATE = "2026-12-21"
 HIMEKA = HIMEKA_ROOT / DATE  # 日付ごとのサブフォルダに自動で分けて保存
 
 # 見出し画像
 EYEBROW_GRAY = "ancohime.com の日記の"
-EYEBROW_PINK = "「熱くなる旦那」"
-EYECATCH_TITLE = ["お金の持たせ方","5つ"]
-EYECATCH_SUB = ["忘年会の10万円、","パチンコで溶けた"]
+EYEBROW_PINK = "「やらない言い訳」"
+EYECATCH_TITLE = ["動画はできるのに","英語はできへん"]
+EYECATCH_SUB = ["違いは","待ってる人やった"]
 
 # 解決策まとめカード ＋ リールのテロップ（共通で使う）
-CARD_TITLE = "熱くなる人への {n}つ"
+CARD_TITLE = "言い訳を封じる {n}つ"
 CARD_FILE = "note解決策{n}つ"
-CARD_EYEBROW = "小遣い以上、溶かしてきた"
+CARD_EYEBROW = "やらへん言い訳は、いくらでも作れる"
 SOLUTIONS = [
-    "持っていく額を、先に決めて渡す",
-    "忘年会代は、先に払っておく",
-    "熱くなったら席を立つ線を決める",
-    "臨時で渡したお金は、記録に残す",
-    "続くなら、相談窓口に電話する",
+    "待ってる人を作る",
+    "別の楽しみにくっつける",
+    "答えんと進まん仕組みにする",
+    "小さすぎる一歩にする",
+    "言い訳を書き出して見る",
 ]
 
 # Instagram リール（9:16）
-REEL_EYEBROW = "忘年会の10万円"
-REEL_HOOK = ["小遣い以上を、","パチンコで","溶かしてきた"]
-REEL_HOOK_SUB = "熱くなったら見境つかん"
-REEL_PROGRESS_LABEL = "熱くなる人への5つ"
-REEL_CLOSE = ["熱くなる前に、","線を決めとく"]
+REEL_EYEBROW = "やらない言い訳"
+REEL_HOOK = ["動画はできる","英語はできへん","なんでや"]
+REEL_HOOK_SUB = "答えは、待ってる人"
+REEL_PROGRESS_LABEL = "言い訳を封じる5つ"
+REEL_CLOSE = ["まず、道具を","置くだけ"]
 REEL_CLOSE_CTA = "▶ 全文は note（プロフのリンク）"
 REEL_CLOSE_SUB = "この日の日記 → ancohime.com"
 
